@@ -29,7 +29,6 @@ I like turning ideas into working software and learning by building things, in u
 <img align="center" alt="MongoDB" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
 <img align="center" alt="Pandas" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
 <img align="center" alt="Flask" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />
-<img align="center" alt="Streamlit" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" />
 <img align="center" alt="Git" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 <img align="center" alt="GitHub" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 </div>
@@ -39,12 +38,13 @@ I like turning ideas into working software and learning by building things, in u
 ### Personal projects
 
 - **[Logbuk OS](https://henriqueperry.github.io/logbukos/)** · A local-first desktop "second brain" to organise notes, trips, tasks, projects, calendar and finances. Built with Tauri (Rust) and React + TypeScript, with everything stored on the user's device. ([site repo](https://github.com/HenriquePerry/logbukos))
-- **[Serie A Football Analytics & Match Prediction](https://github.com/HenriquePerry/Serie-A-Football-Analytics-Match-Prediction)** · End-to-end analytics on historical Serie A data, with machine-learning models that estimate pre-match win/draw/loss probabilities and a Streamlit dashboard.
 - **[AC Milan Squad 2026/27](https://henriqueperry.github.io/Milan_squad/)** · An interactive page with the squad's stats across all competitions, updated daily. A sports analytics portfolio project. ([repo](https://github.com/HenriquePerry/Milan_squad))
 
 ### University projects
 
 - **D5Hive Data Lake: Water Consumption Data Pipeline** (Integrator Project, FEUP/FCUP with Câmara Municipal da Maia) · A data pipeline that extracts, cleans and stores water meter readings in MongoDB, TiDB and CrateDB, detects anomalies and sends automatic reports. Python, Pandas, Flask.
+- **[Crystal Clash](https://github.com/FEUP-LDTS-2024/project-t07g05)** · A timed match-three puzzle game, built in a team of three for the Software Design and Testing Laboratory course, with a focus on SOLID principles and design patterns.
+- **[Discount Recommendation System](https://github.com/HenriquePerry/ia-proj2)** · A proof of concept for an ML-assisted discount recommendation system for an online sports nutrition retailer, using a multi-class classification model to suggest a discount level for each customer. Python. Built in a team of two for the Artificial Intelligence course.
 
 ---
 
