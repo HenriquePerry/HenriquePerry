@@ -2,7 +2,7 @@
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=300&color=FBC02D&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Hello!+I'm+Henrique+Perry;Informatics+and+Computing+Engineering+Student&duration=3200" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=300&color=FBC02D&center=true&vCenter=true&multiline=true&width=900&height=100&lines=Hello!+I'm+Henrique+Perry;Informatics+and+Computing+Engineering+Student&duration=3200" alt="Typing SVG" />
   </a>
 </h1>
 
@@ -57,4 +57,4 @@ I like turning ideas into working software and learning by building things, in u
 
 </div>
 
-[![Henrique's GitHub stats](https://github-readme-stats.vercel.app/api?username=HenriquePerry&theme=onedark)](https://github.com/HenriquePerry) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HenriquePerry&layout=donut&theme=onedark)](https://github.com/HenriquePerry)
+[![Henrique's GitHub stats](https://github-readme-stats.vercel.app/api?username=HenriquePerry&theme=onedark)](https://github.com/HenriquePerry) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HenriquePerry&layout=donut&theme=onedark&hide=html,css)](https://github.com/HenriquePerry)
